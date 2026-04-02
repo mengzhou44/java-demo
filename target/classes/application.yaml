@@ -1,0 +1,5 @@
+# Custom app settings (bound to @ConfigurationProperties(prefix = "app"))
+app:
+  # Maps to Java field connectionString (kebab-case in YAML is normal)
+  connection-string: "jdbc:postgresql://localhost:5432/demo"
+  connection-timeout: 10000
